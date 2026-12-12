@@ -528,6 +528,11 @@ services:
         desc: Mixin that allows Moleculer services to perform GraphQL requests
         official: false
         author: kyleplump
+      - name: '@paymos/moleculer'
+        link: https://github.com/Paymos-labs/moleculer-paymos
+        desc: Official [Paymos](https://paymos.io/docs/server-sdks) crypto payments service mixin and verified webhook receiver for Moleculer microservices.
+        official: false
+        author: Paymos Labs
 
 middlewares:
   title: Middlewares
