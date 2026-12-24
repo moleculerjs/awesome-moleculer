@@ -583,6 +583,10 @@ mixins:
         link: https://gist.github.com/icebob/228498f646822a03a1e7cc14fb0ce856
         desc: It sends the Moleculer log messages to a Grafana Loki server directly
         author: icebob
+      - name: moleculer-plandalf
+        link: https://github.com/plandalf/moleculer-plandalf
+        desc: Buy buttons, checkouts and countdown timers for HTML pages served by moleculer-web.
+        author: plandalf
 
   database:
     title: Database
